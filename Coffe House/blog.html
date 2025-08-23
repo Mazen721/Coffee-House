@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coffee House - Blog</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Josefin+Sans:wght@300;400;700&family=Poppins:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <i class="fa-solid fa-mug-saucer"></i>
+          <div class="logo-text">
+            <span>Coffee</span>
+            <span>House</span>
+          </div>
+        </a>
+        <div class="navigation">
+          <a href="index.html" class="active">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="blog.html">Blog</a>
+          <a href="about.html">About</a>
+          <a href="shop.html">Shop</a>
+          <a href="contact.html">Contact</a>
+          <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+      </nav>
+      <section class="blog-page">
+        <div class="blog-banner">
+          <h3 class="main-heading">Our Blog</h3>
+          <h1>Latest Stories</h1>
+        </div>
+
+        <div class="blog-filters">
+          <div class="search-container">
+            <input type="text" class="search-input" placeholder="Search posts...">
+          </div>
+          <div class="filter-container">
+            <div class="category-filters">
+              <h3>Categories</h3>
+              <label><input type="checkbox" class="category-filter" value="brewing"> Coffee Brewing</label>
+              <label><input type="checkbox" class="category-filter" value="beans"> Coffee Beans</label>
+              <label><input type="checkbox" class="category-filter" value="latte"> Latte Art</label>
+            </div>
+            <div class="tag-filters">
+              <h3>Tags</h3>
+              <label><input type="checkbox" class="tag-filter" value="tutorial"> Tutorial</label>
+              <label><input type="checkbox" class="tag-filter" value="guide"> Guide</label>
+              <label><input type="checkbox" class="tag-filter" value="tips"> Tips</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="blog-grid">
+          <article class="blog-post" data-categories="brewing" data-tags="tutorial,guide">
+            <div class="post-image">
+              <img src="images/image1.jpg" alt="Coffee Brewing" />
+              <div class="post-date">
+                <span>15</span>
+                <span>Jan</span>
+              </div>
+            </div>
+            <div class="post-content">
+              <h2>The Art of Coffee Brewing</h2>
+              <p class="post-meta">
+                <span><i class="fa-solid fa-user"></i> By Admin</span>
+                <span><i class="fa-solid fa-comments"></i> 3 Comments</span>
+              </p>
+              <p>
+                Discover the secrets behind brewing the perfect cup of coffee. From bean selection to water temperature, learn how to elevate your coffee experience at home.
+              </p>
+              <a href="blog-post.html" class="read-more">Read More</a>
+            </div>
+          </article>
+
+          <article class="blog-post" data-categories="beans" data-tags="guide,tips">
+            <div class="post-image">
+              <img src="images/image2.jpg" alt="Coffee Beans" />
+              <div class="post-date">
+                <span>10</span>
+                <span>Jan</span>
+              </div>
+            </div>
+            <div class="post-content">
+              <h2>Exploring Coffee Origins</h2>
+              <p class="post-meta">
+                <span><i class="fa-solid fa-user"></i> By Admin</span>
+                <span><i class="fa-solid fa-comments"></i> 5 Comments</span>
+              </p>
+              <p>
+                Journey through the world's most famous coffee-growing regions and learn about the unique characteristics that make each region's beans special.
+              </p>
+              <a href="blog-post.html" class="read-more">Read More</a>
+            </div>
+          </article>
+
+          <article class="blog-post" data-categories="latte" data-tags="tutorial,tips">
+            <div class="post-image">
+              <img src="images/image3.jpg" alt="Coffee Latte Art" />
+              <div class="post-date">
+                <span>05</span>
+                <span>Jan</span>
+              </div>
+            </div>
+            <div class="post-content">
+              <h2>Mastering Latte Art</h2>
+              <p class="post-meta">
+                <span><i class="fa-solid fa-user"></i> By Admin</span>
+                <span><i class="fa-solid fa-comments"></i> 2 Comments</span>
+              </p>
+              <p>
+                Learn the techniques behind creating beautiful latte art. From basic hearts to intricate designs, discover how to make your coffee visually stunning.
+              </p>
+              <a href="blog-post.html" class="read-more">Read More</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="blog-sidebar">
+          <div class="sidebar-widget">
+            <h3>Search</h3>
+            <form class="search-form">
+              <input type="text" placeholder="Search..." />
+              <button type="submit"><i class="fa-solid fa-search"></i></button>
+            </form>
+          </div>
+
+          <div class="sidebar-widget">
+            <h3>Categories</h3>
+            <ul class="category-list">
+              <li><a href="blog.html?category=brewing">Coffee Brewing</a></li>
+              <li><a href="blog.html?category=beans">Coffee Beans</a></li>
+              <li><a href="blog.html?category=latte">Latte Art</a></li>
+              <li><a href="blog.html?category=recipes">Coffee Recipes</a></li>
+              <li><a href="blog.html?category=culture">Coffee Culture</a></li>
+            </ul>
+          </div>
+
+          <div class="sidebar-widget">
+            <h3>Recent Posts</h3>
+            <div class="recent-posts">
+              <div class="recent-post">
+                <img src="images/image1.jpg" alt="Recent Post" />
+                <div>
+                  <h4>The Art of Coffee Brewing</h4>
+                  <span>Jan 15, 2023</span>
+                </div>
+              </div>
+              <div class="recent-post">
+                <img src="images/image2.jpg" alt="Recent Post" />
+                <div>
+                  <h4>Exploring Coffee Origins</h4>
+                  <span>Jan 10, 2023</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <footer>
+        <p class="copyright">
+          &copy; All Rights Reserved. 2025
+        </p>
+      </footer>
+    </div>
+
+    <script src="blog.js"></script>
+  </body>
+</html> 

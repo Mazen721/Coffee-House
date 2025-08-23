@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coffee House - Menu</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Josefin+Sans:wght@300;400;700&family=Poppins:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <i class="fa-solid fa-mug-saucer"></i>
+          <div class="logo-text">
+            <span>Coffee</span>
+            <span>House</span>
+          </div>
+        </a>
+        <div class="navigation">
+          <a href="index.html">Home</a>
+          <a href="menu.html" class="active">Menu</a>
+          <a href="blog.html">Blog</a>
+          <a href="about.html">About</a>
+          <a href="shop.html">Shop</a>
+          <a href="contact.html">Contact</a>
+          <a href="cart.html"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+      </nav>
+      <section class="menu-page">
+        <h3 class="main-heading">Our Menu</h3>
+        <h1>Delicious Coffee Selection</h1>
+        
+        <div class="menu-categories">
+          <div class="category">
+            <h2>Coffee</h2>
+            <div class="menu-items">
+              <div class="menu-item">
+                <h3>Espresso</h3>
+                <p>Rich and bold espresso shot</p>
+                <span class="price">$3.50</span>
+                <button class="add-to-cart" onclick="addToCart('Espresso', 3.50)">Add to Cart</button>
+              </div>
+              <div class="menu-item">
+                <h3>Cappuccino</h3>
+                <p>Espresso with steamed milk and foam</p>
+                <span class="price">$4.50</span>
+                <button class="add-to-cart" onclick="addToCart('Cappuccino', 4.50)">Add to Cart</button>
+              </div>
+              <div class="menu-item">
+                <h3>Latte</h3>
+                <p>Espresso with steamed milk</p>
+                <span class="price">$4.75</span>
+                <button class="add-to-cart" onclick="addToCart('Latte', 4.75)">Add to Cart</button>
+              </div>
+              <div class="menu-item">
+                <h3>Americano</h3>
+                <p>Espresso with hot water</p>
+                <span class="price">$3.75</span>
+                <button class="add-to-cart" onclick="addToCart('Americano', 3.75)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="category">
+            <h2>Tea</h2>
+            <div class="menu-items">
+              <div class="menu-item">
+                <h3>Green Tea</h3>
+                <p>Fresh and aromatic green tea</p>
+                <span class="price">$3.25</span>
+                <button class="add-to-cart" onclick="addToCart('Green Tea', 3.25)">Add to Cart</button>
+              </div>
+              <div class="menu-item">
+                <h3>Black Tea</h3>
+                <p>Classic English breakfast tea</p>
+                <span class="price">$3.25</span>
+                <button class="add-to-cart" onclick="addToCart('Black Tea', 3.25)">Add to Cart</button>
+              </div>
+              <div class="menu-item">
+                <h3>Herbal Tea</h3>
+                <p>Selection of herbal infusions</p>
+                <span class="price">$3.50</span>
+                <button class="add-to-cart" onclick="addToCart('Herbal Tea', 3.50)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="category">
+            <h2>Pastries</h2>
+            <div class="menu-items">
+              <div class="menu-item">
+                <h3>Croissant</h3>
+                <p>Freshly baked butter croissant</p>
+                <span class="price">$3.50</span>
+                <button class="add-to-cart" onclick="addToCart('Croissant', 3.50)">Add to Cart</button>
+              </div>
+              <div class="menu-item">
+                <h3>Muffin</h3>
+                <p>Daily selection of muffins</p>
+                <span class="price">$3.75</span>
+                <button class="add-to-cart" onclick="addToCart('Muffin', 3.75)">Add to Cart</button>
+              </div>
+              <div class="menu-item">
+                <h3>Danish</h3>
+                <p>Assorted fruit danishes</p>
+                <span class="price">$3.75</span>
+                <button class="add-to-cart" onclick="addToCart('Danish', 3.75)">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <footer>
+        <p class="copyright">
+          &copy; All Rights Reserved. 2025
+        </p>
+      </footer>
+    </div>
+   
+
+    <script src="menu.js"></script>
+  </body>
+</html> 
