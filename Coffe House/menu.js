@@ -4,11 +4,17 @@ document.addEventListener('DOMContentLoaded', function() {
     }
     window.addToCart = function(itemName, price) {
         const cart = JSON.parse(localStorage.getItem('cart'));
-        cart.push({
-            name: itemName,
-            price: price,
-            quantity: 1
-        });
+        const existingItem = cart.find(item => item.name === itemName);
+
+        if (existingItem) {
+            existingItem.quantity++;
+        } else {
+            cart.push({
+                name: itemName,
+                price: price,
+                quantity: 1
+            });
+        }
         localStorage.setItem('cart', JSON.stringify(cart));
         showNotification(`${itemName} added to cart!`);
     };

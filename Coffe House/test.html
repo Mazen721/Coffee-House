@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cart Test</title>
+</head>
+<body>
+    <h1>Shopping Cart Test</h1>
+    <div id="test-results"></div>
+
+    <script src="menu.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Clear cart before test
+            localStorage.setItem('cart', JSON.stringify([]));
+
+            // Test case
+            console.log('Running test: adding "Espresso" twice...');
+            addToCart('Espresso', 3.50);
+            addToCart('Espresso', 3.50);
+
+            const cart = JSON.parse(localStorage.getItem('cart'));
+            const testResultsDiv = document.getElementById('test-results');
+
+            let pass = false;
+            if (cart.length === 1 && cart[0].name === 'Espresso' && cart[0].quantity === 2) {
+                pass = true;
+            }
+
+            if (pass) {
+                testResultsDiv.innerHTML = '<p style="color: green;">Test PASSED: Cart correctly updated.</p>';
+                console.log('Test PASSED');
+            } else {
+                testResultsDiv.innerHTML = '<p style="color: red;">Test FAILED: Cart did not update correctly.</p>';
+                console.error('Test FAILED. Cart contents:', cart);
+            }
+        });
+    </script>
+</body>
+</html>
